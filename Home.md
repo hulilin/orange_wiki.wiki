@@ -113,7 +113,14 @@
 |----|----|
 |event_id|活动id，此次固定位1001|
 |data|答题内容，json格式{{"question_id":1,"answer":1}} question_id为问题id，answer为问题用户选项，所有题目全部答完后做一次提交
-
+#### 返回值json
+```javascript
+{
+    "code": 1001,
+    "msg": "The given data was invalid.",
+    "data": []
+}
+```
 
 # 获取答题状态
     https://weixueservice-welearning.synapse-ai.cn/api/activity/answerstatus
@@ -122,6 +129,14 @@
 |----|----|
 |event_id|活动id，此次固定位1001|
 |uid|用户id|
+#### 返回值
+```javascript
+{
+    "code": 1000,
+    "msg": "success.",
+    "data": true
+}
+```
 
 
 # 获取分组
