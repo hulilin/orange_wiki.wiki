@@ -1,2 +1,4 @@
 - [获取用户积分](userscore)
 - [为用户增加积分](addscore)
+- [积分商城商品列表](goodslist)
+- [选择商品兑换](change)
