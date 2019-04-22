@@ -4,6 +4,7 @@
 | 参数名 | 描述 |
 |----|----|
 | code | 微信oauth code |
+| cookie | WX-USERID|
 
 #### 返回值json
 ```javascript
