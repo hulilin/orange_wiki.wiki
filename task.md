@@ -1,1 +1,2 @@
 - [获取任务列表](tasklist)
+- [获取单任务详情](taskinfo)
