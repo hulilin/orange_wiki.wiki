@@ -3,7 +3,7 @@
 #### 参数(GET)
 | 参数名 | 描述 |
 |----|----|
-| code | 微信oauth code |
+| code | 微信oauth code，仅第一次用，浏览器种下cookie之后则不需要该参数 |
 | cookie | WX-USERID|
 
 #### 返回值json
