@@ -2,4 +2,3 @@
 - [获取当前登录用户](loginuser)
 - [获取用户分组](getteam)
 - [设置分组名](setteamname)
-- [每日签到](signdaily)
