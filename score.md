@@ -1,0 +1,2 @@
+- [获取用户积分](userscore)
+- [为用户增加积分](addscore)
