@@ -1,1 +1,2 @@
 - [微信登录授权](wechat_oauth)
+- [获取当前登录用户](loginuser)
