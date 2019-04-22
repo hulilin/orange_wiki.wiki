@@ -6,3 +6,4 @@ API接口文档
 - [积分相关](score)
 - [任务相关](task)
 - [抽奖相关](lottery)
+- [榜单相关](toplist)
