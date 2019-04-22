@@ -1,1 +1,1 @@
-- 微信登录授权 (wechat_oauth)
+- [微信登录授权](wechat_oauth)
