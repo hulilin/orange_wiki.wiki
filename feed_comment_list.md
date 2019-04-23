@@ -1,4 +1,4 @@
-### feed列表
+### 评论列表
 
 #### API
     https://weixueservice-welearning.synapse-ai.cn/feed/comment/list
