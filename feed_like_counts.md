@@ -1,4 +1,4 @@
-### feed列表
+### 赞总数
 
 #### API
     https://weixueservice-welearning.synapse-ai.cn/feed/like/counts
