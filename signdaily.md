@@ -1,5 +1,5 @@
 # 登录
-    https://weixueservice-welearning.synapse-ai.cn/api/sign/sign
+    https://weixueservice-welearning.synapse-ai.cn/api/daily/sign
 #### 参数(GET)
 | 参数名 | 描述 |
 |----|----|
