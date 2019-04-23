@@ -9,13 +9,14 @@
 ```javascript
 {
     "code": 1000,
-    "msg": "sucess",
-    "data": [
-        {
-            
-            
+    "msg": "success",
+    "data": {
+        "result": "true",
+        "lottery": {
+            "title": "幸运",
+            "score": 2
         }
-    ]
+    }
 }
 ```
 
