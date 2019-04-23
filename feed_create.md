@@ -1,4 +1,4 @@
-### feed列表
+### 新建feed
 
 #### API
     https://weixueservice-welearning.synapse-ai.cn/feed/create
