@@ -12,7 +12,7 @@
     "msg": "success",
     "data": {
         "show_type": 0, //等于1 先展示抽奖，等于0，直接展示抽奖
-        "ads": {
+        "ads": { //广告内容
             "id": 33,
             "image": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1556032594241&di=9615b985733546ba53a02c984b20e764&imgtype=0&",
             "url": "http://baidu.com",
