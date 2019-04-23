@@ -11,39 +11,24 @@
    {
     "code": 1000,
     "msg": "success",
-    "data": {
-        "errcode": 0,
-        "errmsg": "ok",
-        "userid": "V_CHENHAO",
-        "name": "陈昊",
-        "department": [
-            1351
-        ],
-        "position": "",
-        "mobile": "18911207197",
-        "gender": "1",
-        "email": "",
-        "avatar": "http://p.qlogo.cn/bizmail/icMpzQqNgDfoxcwPWHXS04xxhgibNhBvKHcL0Vd3Oeck4n5RTKpRLEpA/",
-        "status": 1,
-        "isleader": 0,
-        "english_name": "",
-        "telephone": "",
-        "enable": 1,
-        "hide_mobile": 0,
-        "order": [
-            0
-        ],
-        "external_profile": {
-            "external_attr": [],
-            "external_corp_name": ""
-        },
-        "qr_code": "https://open.work.weixin.qq.com/wwopen/userQRCode?vcode=vca78a67e1fd947aae",
-        "alias": "",
-        "is_leader_in_dept": [
-            0
-        ],
-        "address": "",
-        "region": 1
-    }
+    "data": [
+        {
+            "id": 1,
+            "title": "aaaaaa",
+            "desc": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "images": [
+                "https://wx1.sinaimg.cn/mw690/858ea3b0ly1g2cui10m8tj22bc1jkx6q.jpg",
+                "https://wx3.sinaimg.cn/mw690/858ea3b0ly1g2cui4qw34j22bc1jke83.jpg"
+            ],
+            "files": {
+                "type": "pdf",
+                "url": "https://wx3.sinaimg.cn/mw690/858ea3b0ly1g2cui4qw34j22bc1jke83.jpg"
+            },
+            "type": 1,
+            "step": 1,
+            "created_at": "2019-04-23 22:44:25",
+            "updated_at": "2019-04-23 22:50:47"
+        }
+    ]
 }
 ```
