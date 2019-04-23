@@ -9,13 +9,21 @@
 ```javascript
 {
     "code": 1000,
-    "msg": "sucess",
-    "data": [
-        {
-            
-            
+    "msg": "success",
+    "data": {
+        "show_type": 0, //等于1 先展示抽奖，等于0，直接展示抽奖
+        "ads": {
+            "id": 33,
+            "image": "https://timgsa.baidu.com/timg?image&quality=80&size=b9999_10000&sec=1556032594241&di=9615b985733546ba53a02c984b20e764&imgtype=0&",
+            "url": "http://baidu.com",
+            "created_at": "2019-04-23 20:29:24",
+            "updated_at": "0000-00-00 00:00:00",
+            "start_time": "0000-00-00 00:00:00",
+            "end_time": "0000-00-00 00:00:00",
+            "status": 1,
+            "desc": "aaaaaaa"
         }
-    ]
+    }
 }
 ```
 
