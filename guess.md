@@ -1,4 +1,4 @@
-# 获取分组
+# 抽奖
     https://weixueservice-welearning.synapse-ai.cn/api/task/guess
 
 #### 参数（GET）
