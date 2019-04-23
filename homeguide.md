@@ -1,4 +1,4 @@
-# 获取分组
+# 首页引导
     https://weixueservice-welearning.synapse-ai.cn/api/task/homeguide
 
 #### 参数（GET）
