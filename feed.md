@@ -5,3 +5,4 @@
 - [赞总数](feed_like_counts)
 - [赞状态](feed_like_status)
 - [赞/取消赞](feed_like_switch)
+- [布局列表](layout_list)
