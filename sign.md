@@ -1,3 +1,3 @@
 - [每日签到](signdaily)
 - [当日签到用户](signedlist)
-- [当月签到用户](month)
+- [用户当日签到记录](month)
