@@ -1,3 +1,4 @@
 - [每日签到](signdaily)
 - [当日签到用户](signedlist)
 - [用户当日签到记录](month)
+- [区域用户签到次数](usercountsbymonth)
