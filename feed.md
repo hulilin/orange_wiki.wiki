@@ -6,3 +6,5 @@
 - [赞状态](feed_like_status)
 - [赞/取消赞](feed_like_switch)
 - [布局列表](layout_list)
+- [全部区域列表](feed_region_all)
+- [筛选区域列表](feed_region_list)
