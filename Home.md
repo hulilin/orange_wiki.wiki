@@ -8,3 +8,4 @@ API接口文档
 - [榜单相关](toplist)
 - [签到日历](sign)
 - [日志](log)
+- [banner广告](banner)
