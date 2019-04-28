@@ -1,4 +1,4 @@
-# 登录
+# 录入关键词
     https://weixueservice-welearning.synapse-ai.cn/api/keyword/add
 #### 参数(GET)
 | 参数名 | 描述 |
