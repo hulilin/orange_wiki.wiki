@@ -9,3 +9,4 @@ API接口文档
 - [签到日历](sign)
 - [日志](log)
 - [banner广告](banner)
+- [关键词](keyword)
