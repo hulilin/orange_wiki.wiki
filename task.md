@@ -3,3 +3,4 @@
 - [获取任务列表](tasklist)
 - [获取单任务详情](taskinfo)
 - [获取任务阅读列表](taskreaduser)
+- [新加任务](add)
