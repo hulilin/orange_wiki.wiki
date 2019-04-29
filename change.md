@@ -4,5 +4,5 @@
 | 参数名 | 描述 |
 |----|----|
 | goods_id | 商品id|
-|number|兑换梳理|
+|number|兑换数量|
 |address|地址信息|
