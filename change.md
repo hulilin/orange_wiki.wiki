@@ -3,8 +3,6 @@
 #### 参数(GET)
 | 参数名 | 描述 |
 |----|----|
-| goods_id |  |
-|name||
-|address||
-|tell||
-|num||
+| goods_id | 商品id|
+|number|兑换梳理|
+|address|地址信息|
