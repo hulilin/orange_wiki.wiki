@@ -1,7 +1,7 @@
 ### 周榜列表
 
 #### API
-    https://weixueservice-welearning.synapse-ai.cn/feedbillboard/weekly
+    https://weixueservice-welearning.synapse-ai.cn/feed/billboard/weekly
 
 
 #### 参数（GET)
