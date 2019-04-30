@@ -2,3 +2,4 @@
 - [获取分类](typelist)
 - [增加分类内容](addinfo)
 - [获取分类内容](list)
+- [获取内容详情](docinfo)
