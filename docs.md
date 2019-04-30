@@ -1,4 +1,4 @@
-- [增加分类](adddoc)
+- [增加分类](addtype)
 - [获取分类](typelist)
 - [增加分类内容](addinfo)
 - [获取分类内容](list)
