@@ -1,4 +1,5 @@
 - [feed列表](feed_list)
+- [feed详情](feed_info)
 - [新建feed](feed_create)
 - [评论列表](feed_comment_list)
 - [新建评论](feed_comment_create)
