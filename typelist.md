@@ -12,6 +12,12 @@
  {
     "code": 1000,
     "msg": "success",
-    "data":[]
+    "data": [
+        {
+            "id": 3,
+            "title": "aaaaaaaaa",
+            "class": 1
+        }
+    ]
 }
 ```
