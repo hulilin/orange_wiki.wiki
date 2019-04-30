@@ -1,5 +1,5 @@
 # 获取任务列表
-    https://weixueservice-welearning.synapse-ai.cn/api/doc/list
+    https://weixueservice-welearning.synapse-ai.cn/api/doc/infolist
 #### 参数(GET)
 | 参数名 | 描述 |
 |----|----|
