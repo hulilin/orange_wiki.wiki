@@ -10,3 +10,4 @@ API接口文档
 - [日志](log)
 - [banner广告](banner)
 - [关键词](keyword)
+- [绝学殿](docs)
