@@ -8,3 +8,9 @@
 - [布局列表](layout_list)
 - [全部区域列表](feed_region_all)
 - [筛选区域列表](feed_region_list)
+
+### 榜单相关接口
+- [周榜列表](feed_billboard_weekly)
+- [总榜列表](feed_billboard_top)
+- [用户/团队/大区当前周排名](feed_billboard_week)
+- [用户/团队/大区当前总排名](feed_billboard_current)
