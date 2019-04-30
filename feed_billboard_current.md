@@ -1,7 +1,7 @@
 ### 总榜当前排名
 
 #### API
-    https://weixueservice-welearning.synapse-ai.cn/feedbillboard/current
+    https://weixueservice-welearning.synapse-ai.cn/feed/billboard/current
 
 
 #### 参数（GET)
