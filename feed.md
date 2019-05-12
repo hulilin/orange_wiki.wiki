@@ -9,6 +9,8 @@
 - [布局列表](layout_list)
 - [全部区域列表](feed_region_all)
 - [筛选区域列表](feed_region_list)
+- [feed加精选](feed_select)
+- [feed取消精选](feed_select_cancel)
 
 ### 榜单相关接口
 - [周榜列表](feed_billboard_weekly)
