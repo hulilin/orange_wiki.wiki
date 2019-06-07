@@ -1,0 +1,12 @@
+### feed详情
+
+#### API
+    https://weixueservice-welearning.synapse-ai.cn/operation/feed/info
+
+
+#### 参数（GET)
+| 参数名 | 描述 |
+|----|----|
+| feed_id | feed id |
+
+
