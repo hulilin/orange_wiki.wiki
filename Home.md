@@ -12,6 +12,7 @@ API接口文档
 - [banner广告](banner)
 - [关键词](keyword)
 - [绝学殿](docs)
+- [商城](goods)
 
 ## 双面超人接口
 
