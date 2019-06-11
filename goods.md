@@ -1,0 +1,6 @@
+- [添加商品](addgoods)
+- [删除商品](delgoods)
+- [修改商品](updategoods)
+- [商品列表](goodslist)
+- [选择商品兑换](change)
+- [商品兑换记录](changelist)
