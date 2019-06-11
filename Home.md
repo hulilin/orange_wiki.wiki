@@ -13,6 +13,7 @@ API接口文档
 - [关键词](keyword)
 - [绝学殿](docs)
 - [商城](goods)
+- [大区管理](regions)
 
 ## 双面超人接口
 
