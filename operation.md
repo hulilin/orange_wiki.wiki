@@ -6,4 +6,7 @@
 - [赞总数](operation_feed_like_counts)
 - [赞状态](operation_feed_like_status)
 - [赞/取消赞](operation_feed_like_switch)
+- [评论赞总数](operation_feed_comment_like_counts)
+- [评论赞状态](operation_feed_comment_like_status)
+- [评论赞/取消赞](operation_feed_comment_like_switch)
 
