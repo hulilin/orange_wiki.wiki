@@ -1,4 +1,4 @@
-### 赞总数
+### 评论赞总数
 
 #### API
     https://weixueservice-welearning.synapse-ai.cn/operation/feed/comment/like/counts
