@@ -1,2 +1,4 @@
 - [首页关键词](keywordhome)
 - [新增关键词](addkeyword)
+- [编辑关键词](updatekeyword)
+- [删除关键词](delkeyword)
