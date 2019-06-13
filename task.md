@@ -4,3 +4,6 @@
 - [获取单任务详情](taskinfo)
 - [获取任务阅读列表](taskreaduser)
 - [新加任务](addtask)
+- [更新任务内容](updatetask)
+- [删除任务](deltask)
+- [更新任务状态](updatetasktatus)
