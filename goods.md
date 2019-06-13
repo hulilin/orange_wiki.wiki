@@ -4,3 +4,4 @@
 - [商品列表](goodslist)
 - [选择商品兑换](change)
 - [商品兑换记录](changelist)
+- [商品详情](goodsinfo)
