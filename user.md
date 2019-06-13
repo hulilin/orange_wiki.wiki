@@ -4,3 +4,5 @@
 - [设置分组名](setteamname)
 
 - [添加用户](adduser)
+- [更新用户](updateuser)
+- [删除用户](deluser) 
