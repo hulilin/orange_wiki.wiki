@@ -3,3 +3,6 @@
 - [增加分类内容](addinfo)
 - [获取分类内容](list)
 - [获取内容详情](docinfo)
+- [更新内容](updatedoc)
+- [删除内容](deldoc)
+- [删除分类](deltype)
