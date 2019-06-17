@@ -6,3 +6,4 @@
 - [更新内容](updatedoc)
 - [删除内容](deldoc)
 - [删除分类](deltype)
+- [更新分类](updatetype)
