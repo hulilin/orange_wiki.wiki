@@ -1,1 +1,4 @@
 - [新增日志](add)
+- [新增日志导出任务](addexporttask)
+- [查看日志导出任务列表](exporttasklist)
+- [下载导出日志文件](downloadfile)
