@@ -1,1 +1,2 @@
 - [首页轮播](homebanner)
+- [更新banner](updatebanner)
