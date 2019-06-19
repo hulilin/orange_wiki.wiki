@@ -11,6 +11,7 @@
 - [筛选区域列表](feed_region_list)
 - [feed加精选](feed_select)
 - [feed取消精选](feed_select_cancel)
+- [feed下载](feed_list_download)
 
 ### 榜单相关接口
 - [周榜列表](feed_billboard_weekly)
