@@ -9,4 +9,6 @@
 - [评论赞总数](operation_feed_comment_like_counts)
 - [评论赞状态](operation_feed_comment_like_status)
 - [评论赞/取消赞](operation_feed_comment_like_switch)
+- [feed下载](operation_feed_download)
+- [评论下载](operation_feed_comment_download)
 
