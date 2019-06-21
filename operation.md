@@ -11,4 +11,4 @@
 - [评论赞/取消赞](operation_feed_comment_like_switch)
 - [feed下载](operation_feed_download)
 - [评论下载](operation_feed_comment_download)
-
+- [统计数据下载](operation_feed_statistics)
