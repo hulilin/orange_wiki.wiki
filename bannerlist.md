@@ -1,5 +1,5 @@
 # 登录
-    https://weixueservice-welearning.synapse-ai.cn/api/banner/home
+    https://weixueservice-welearning.synapse-ai.cn/api/banner/list
 #### 参数(GET)
 | 参数名 | 描述 |
 |----|----|
