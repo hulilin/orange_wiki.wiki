@@ -7,19 +7,25 @@
 
 #### 返回值 json
 ```javascript
- {
+{
     "code": 1000,
     "msg": "success",
     "data": {
-        "id": 2,
-        "desc": "aaaaaaa",
+        "pos": "home",
+        "desc": "home",
         "images": [
-            "https://wx3.sinaimg.cn/mw690/62c49aa6gy1g2dtdp7tmjj20td11etgu.jpg",
-            "https://wx1.sinaimg.cn/mw690/62c49aa6gy1g2dtdpaeb2j20td11ejxy.jpg"
-        ],
-        "url": "http://baidu.com",
-        "created_at": "2019-04-28 10:46:11",
-        "updated_at": "2019-04-28 10:46:11"
+            {
+                "id": 2,
+                "desc": "bannerandwulin",
+                "img": "https://sfa-tenant-novowxy.oss-cn-beijing.aliyuncs.com/AnticipateGloryV2/Banner/img/banner2.jpg",
+                "url": "https://weixueservice-welearning.synapse-ai.cn/frontend/app/index.html#/pages/image?image=https%3A%2F%2Fsfa-tenant-novowxy.oss-cn-beijing.aliyuncs.com%2FAnticipateGloryV2%2FBanner%2Fimg%2Fdetail.png&title=%E8%AF%A6%E6%83%85%E9%A1%B5"
+            },
+            {
+                "id": 3,
+                "desc": "cccccccccccccc",
+                "img": "aaaaaaaaaaaaaaa",
+                "url": "bbbbbbbbbbbbbb"
+            }
+        ]
     }
 }
-```
