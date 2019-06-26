@@ -1,3 +1,4 @@
 - [首页轮播](homebanner)
 - [更新banner](updatebanner)
 - [banner列表](bannerlist)
+- [增加banner](addbaner)
