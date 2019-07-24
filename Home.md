@@ -23,8 +23,8 @@ API接口文档
 ## 先声夺人
 
 - [添加场景](add_scene)
-- [删除场景]（del_scene）
-- [修改场景] (update_scene)
+- [删除场景](del_scene）
+- [修改场景](update_scene)
 - [场景列表](scene_list)
 
 - [保存微信音频ID](add_wx_audio)
@@ -32,5 +32,5 @@ API接口文档
 - [给音频点赞](like_audio)
 - [获取该场景下的音频列表](audio_list)
 
-- [用户行为数据统计-点击次数和发生次数统计] (user_action_data)
-- [音频数据统计-音频地址，音频赞数，发布人等] (audio_data)
+- [用户行为数据统计-点击次数和发生次数统计](user_action_data)
+- [音频数据统计-音频地址，音频赞数，发布人等](audio_data)
