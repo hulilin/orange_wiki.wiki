@@ -23,7 +23,7 @@ API接口文档
 ## 先声夺人
 
 - [添加场景](add_scene)
-- [删除场景](del_scene）
+- [删除场景](del_scene)
 - [修改场景](update_scene)
 - [场景列表](scene_list)
 
