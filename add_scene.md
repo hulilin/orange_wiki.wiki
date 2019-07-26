@@ -7,7 +7,7 @@
 |desc|描述|
 |image|图片地址|
 |video|视频地址|
-
+|tips|发声提示|
 #### 返回值 json
 ```javascript
  {
