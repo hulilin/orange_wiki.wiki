@@ -1,5 +1,5 @@
 # 获取音频信息
-    https://weixueservice-welearning.synapse-ai.cn/api/audio/check
+    https://weixueservice-welearning.synapse-ai.cn/api/audio/checkuserstate
 #### 参数(GET)
 | 参数名 | 描述 |
 |----|----|
