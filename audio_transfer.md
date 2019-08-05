@@ -9,10 +9,10 @@
 
 ```json
 {
-code: 1000,
-msg: "上传成功",
-data: {
-url: "https://wx-audio-huabei.oss-cn-zhangjiakou.aliyuncs.com/test1.speex"
-}
+  "code": 1000,
+  "msg": "上传成功",
+  "data": {
+    "url": "https://wx-audio-huabei.oss-cn-zhangjiakou.aliyuncs.com/test1.speex"
+  }
 }
 ```
