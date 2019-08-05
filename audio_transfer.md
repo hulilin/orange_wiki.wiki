@@ -1,4 +1,4 @@
-# 获取音频信息
+# 将wx的音频转移到阿里云
     https://weixueservice-welearning.synapse-ai.cn/api/audio/transfer
 
 #### 参数(GET)
