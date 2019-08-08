@@ -7,6 +7,7 @@
 | audio_length| 音频时长|
 | wx_audio_id| 微信音频id|
 |oss_url| 阿里云oss地址|
+|text| 文本内容|
 
 #### 返回值json
 ```javascript
