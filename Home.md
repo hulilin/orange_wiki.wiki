@@ -32,4 +32,5 @@ API接口文档
 - [检测用户是否已发声](use_audio_check)
 - [用户行为数据统计-点击次数和发生次数统计](user_action_data)
 - [音频数据统计-音频地址，音频赞数，发布人等](audio_data)
+- [赞数据统计](audio_like_data)
 - [将微信音频转换到阿里云OSS存储](audio_transfer)
