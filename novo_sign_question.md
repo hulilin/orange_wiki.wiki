@@ -11,7 +11,7 @@
     "data": [
         {
             "id": 5,
-            "type": 1,
+            "type": 1,  // 1单选  2多选
             "content": {
                 "question": "测试问题1",
                 "options": {
