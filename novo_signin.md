@@ -1,5 +1,5 @@
 # 登录
-    https://weixueservice-welearning.synapse-ai.cn/novo/signin
+    https://weixueservice-welearning.synapse-ai.cn/novo/daily
 #### 参数(GET)
 | 参数名 | 描述 |
 |----|----|
