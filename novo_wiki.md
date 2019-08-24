@@ -1,7 +1,7 @@
 ## 签到日历
 - [当日签到](novo_signin)
 - [当日团队签到情况](novo_signin_day)
-
+- [连续签到天数](novo_signin_daynum)
 
 ## 答题
 
