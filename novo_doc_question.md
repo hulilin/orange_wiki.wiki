@@ -2,9 +2,10 @@
 # 获取问题列表
     https://weixueservice-welearning.synapse-ai.cn/novo/question/doc
 #### 参数（GET）
-    |参数|说明|
-     |---|---|
-     |event_id|题库id，从绝佳攻略详细信息中获取 event_id字段|
+|参数|说明|
+|---|---|
+|event_id|题库id，从绝佳攻略详细信息中获取 event_id字段|
+
 ##### 返回值
 ```javascript
 {
