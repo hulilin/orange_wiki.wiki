@@ -3,6 +3,9 @@
 - [当日团队签到情况](novo_signin_day)
 - [连续签到天数](novo_signin_daynum)
 
+## 积分
+
+
 ## 答题
 
 - [签到题](novo_sign_question)
