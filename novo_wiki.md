@@ -21,3 +21,16 @@
 - [生成邀请url](novo_invite)
 - [验证邀请](novo_invite_verify)
 
+## 积分信息
+- [当前用户积分信息](novo_credits)
+
+
+## 积分商城
+- [商品列表接口](novo_shop_product_list)
+- [当前收货地址信息](novo_shop_address_info)
+- [收货地址信息更新](novo_shop_address_save)
+- [兑换订单创建](novo_shop_order_create)
+- [兑换记录](novo_shop_order_list)
+
+
+
