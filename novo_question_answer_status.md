@@ -7,8 +7,8 @@
 #### 返回值json
 ```javascript
 {
-    "code": 1001,
-    "msg": "The given data was invalid.",
-    "data": []
+    "code": 1000,
+    "msg": "Success.",
+    "data": true
 }
 ```
