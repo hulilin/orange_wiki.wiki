@@ -34,3 +34,4 @@
 
 ## 游戏
 - [保存游戏记录](novo_game_save)
+- [查询用户的所有游戏记录](novo_game_recordlist)
