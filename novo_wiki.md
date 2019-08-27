@@ -13,6 +13,7 @@
 - [签到题](novo_sign_question)
 - [绝佳攻略题](novo_doc_question)
 - [提交答题](novo_question_answer)
+- [判断答题状态](novo_question_answer_status)
 
 ## 绝佳攻略
 
