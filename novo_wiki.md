@@ -18,6 +18,7 @@
 ## 绝佳攻略
 
 ## 拉新相关
+- [是否新用户](novo_freshman_new)
 - [邀请用户](novo_invite)
 
 ## 积分信息
