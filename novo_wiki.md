@@ -32,5 +32,5 @@
 - [兑换订单创建](novo_shop_order_create)
 - [兑换记录](novo_shop_order_list)
 
-
-
+## 游戏
+- [保存游戏记录](novo_game_save)
