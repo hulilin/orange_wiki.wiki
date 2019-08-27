@@ -1,5 +1,5 @@
 
-# 获取问题列表
+# 检测当前用户是否为新用户
     https://weixueservice-welearning.synapse-ai.cn/novo/freshman/new
 #### 参数（GET）
     无
