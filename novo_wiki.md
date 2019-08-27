@@ -19,6 +19,7 @@
 
 ## 拉新相关
 - [是否新用户](novo_freshman_new)
+- [设置当前用户为老用户](novo_freshman_verify)
 - [邀请用户](novo_invite)
 
 ## 积分信息
