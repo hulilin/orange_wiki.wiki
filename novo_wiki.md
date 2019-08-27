@@ -18,9 +18,7 @@
 ## 绝佳攻略
 
 ## 拉新相关
-- [验证用户是否为新用户](novo_freshman_new)
-- [生成邀请url](novo_invite)
-- [验证邀请](novo_invite_verify)
+- [邀请用户](novo_invite)
 
 ## 积分信息
 - [当前用户积分信息](novo_credits)
