@@ -8,8 +8,14 @@
 #### 返回值json
 ```javascript
 {
-    "code": 1001,
-    "msg": "The given data was invalid.",
-    "data": []
+    "code": 1000,
+    "msg": "sucess",
+    "data": {
+        "1064": {
+            "state": 1,  // 1成功，0 失败
+            "answer": "1,2,3,4", //正确答案
+            "user_selected": "1,2,3,4" // 用户选择的答案
+        }
+    }
 }
 ```
