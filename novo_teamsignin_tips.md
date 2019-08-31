@@ -10,7 +10,7 @@
     "code": 1000,
     "msg": "success",
     "data": {
-        "show_tips": 0
+        "show_tips": 0 // 1提示，0不提示
     }
 }
 ```
