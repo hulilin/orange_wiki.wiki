@@ -37,3 +37,7 @@
 ## 游戏
 - [保存游戏记录](novo_game_save)
 - [查询用户的所有游戏记录](novo_game_recordlist)
+
+## 数据统计
+- [答题统计](novo_quesiton_data)
+- [访问统计](novo_access_data)
