@@ -29,6 +29,7 @@
 
 ## 积分信息
 - [当前用户积分信息](novo_credits)
+- [添加积分](novo_credits_add)
 
 
 ## 积分商城
