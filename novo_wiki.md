@@ -36,6 +36,8 @@
 
 ## 积分商城
 - [商品列表接口](novo_shop_product_list)
+- [新建兑换商品](novo_shop_product_create)
+- [修改兑换商品](novo_shop_product_update)
 - [当前收货地址信息](novo_shop_address_info)
 - [收货地址信息更新](novo_shop_address_save)
 - [兑换订单创建](novo_shop_order_create)
