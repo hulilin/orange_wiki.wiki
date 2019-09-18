@@ -41,7 +41,9 @@
 - [当前收货地址信息](novo_shop_address_info)
 - [收货地址信息更新](novo_shop_address_save)
 - [兑换订单创建](novo_shop_order_create)
-- [兑换记录](novo_shop_order_list)
+- [兑换记录](novo_shop_order_detail)
+- [兑换后台记录](novo_shop_order_list)
+- [兑换后台记录下载](novo_shop_order_download)
 
 ## 游戏
 - [保存游戏记录](novo_game_save)
