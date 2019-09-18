@@ -7,7 +7,7 @@
 - [团队签到提示](novo_teamsignin_tips)
 
 ## 积分榜单
-- [月榜列表](novo_billboard_weekly)
+- [月榜列表](novo_billboard_monthly)
 - [总榜列表](novo_billboard_top)
 - [用户/团队/大区当前月排名](novo_billboard_month)
 - [用户/团队/大区当前总排名](novo_billboard_current)
