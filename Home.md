@@ -38,3 +38,6 @@ API接口文档
 
 ## 诺和佳
 - [诺和佳接口wiki](novo_wiki)
+
+## 气泡提醒
+- [气泡提醒](bubble_show_api)
