@@ -11,10 +11,10 @@
 
 ```json
 {
-code: 1000,
-msg: "success",
-data: {
-display: 0 // 0不展示，1展示
-}
+    code: 1000,
+    msg: "success",
+    data: {
+        display: 0 // 0不展示，1展示
+    }
 }
 ```
