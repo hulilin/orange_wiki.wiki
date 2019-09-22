@@ -36,10 +36,13 @@ API接口文档
 - [将微信音频转换到阿里云OSS存储](audio_transfer)
 
 ## 1+1 预写未来
-- [ ] [寄语列表](plus_feed_list)
-- [ ] [寄语详情](plus_feed_info)
-- [ ] [上传寄语](plus_feed_create)
-- [ ] [寄语点赞](plus_like_create)
+- [x] [寄语列表](plus_feed_list)
+- [x] [寄语详情](plus_feed_info)
+- [x] [上传寄语](plus_feed_create)
+- [x] [寄语点赞](plus_like_create)
+- [ ] [上传寄语统计下载](plus_feed_download)
+- [ ] [寄语点赞统计下载](plus_like_download)
+- [ ] [点赞详情统计](plus_like_list_download)
 
 
 ## 诺和佳
