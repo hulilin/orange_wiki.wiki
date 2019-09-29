@@ -40,9 +40,9 @@ API接口文档
 - [x] [寄语详情](plus_feed_info)
 - [x] [上传寄语](plus_feed_create)
 - [x] [寄语点赞](plus_like_create)
-- [ ] [上传寄语统计下载](plus_feed_download)
-- [ ] [寄语点赞统计下载](plus_like_download)
-- [ ] [点赞详情统计](plus_like_list_download)
+- [x] [上传寄语统计下载](plus_feed_download)
+- [x] [寄语点赞统计下载](plus_like_download)
+- [x] [点赞详情统计](plus_like_list_download)
 
 
 ## 诺和佳
