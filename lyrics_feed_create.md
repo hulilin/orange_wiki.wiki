@@ -1,7 +1,7 @@
-### 上传寄语
+### 上传歌词
 
 #### API
-    https://weixueservice-welearning.synapse-ai.cn/plus/feed/create
+    https://weixueservice-welearning.synapse-ai.cn/lyrics/feed/create
 
 
 #### 参数（GET)
