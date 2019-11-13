@@ -1,4 +1,4 @@
-### 寄语列表
+### 歌词列表
 
 #### API
     https://weixueservice-welearning.synapse-ai.cn/lyrics/feed/list
