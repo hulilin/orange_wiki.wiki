@@ -44,11 +44,11 @@ API接口文档
 - [x] [寄语点赞统计下载](plus_like_download)
 - [x] [点赞详情统计](plus_like_list_download)
 
-## 唯初心，未改变
-- [ ] [歌词列表](lyrics_feed_list)
-- [ ] [歌词详情](lyrics_feed_info)
-- [ ] [上传歌词](lyrics_feed_create)
-- [ ] [歌词点赞](lyrics_like_create)
+## 主题曲 由你定义
+- [x] [歌词列表](lyrics_feed_list)
+- [x] [歌词详情](lyrics_feed_info)
+- [x] [上传歌词](lyrics_feed_create)
+- [x] [歌词点赞](lyrics_like_create)
 - [ ] [上传歌词统计下载](lyrics_feed_download)
 - [ ] [歌词点赞统计下载](lyrics_like_download)
 - [ ] [歌词点赞详情统计](lyrics_like_list_download)
