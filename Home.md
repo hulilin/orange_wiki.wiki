@@ -49,9 +49,9 @@ API接口文档
 - [x] [歌词详情](lyrics_feed_info)
 - [x] [上传歌词](lyrics_feed_create)
 - [x] [歌词点赞](lyrics_like_create)
-- [ ] [上传歌词统计下载](lyrics_feed_download)
-- [ ] [歌词点赞统计下载](lyrics_like_download)
-- [ ] [歌词点赞详情统计](lyrics_like_list_download)
+- [x] [上传歌词统计下载](lyrics_feed_download)
+- [x] [歌词点赞统计下载](lyrics_like_download)
+- [x] [歌词点赞详情统计](lyrics_like_list_download)
 
 
 ## 诺和佳
