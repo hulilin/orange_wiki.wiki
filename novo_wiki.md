@@ -18,6 +18,7 @@
 - [录入题目](novo_create_question)
 - [签到题](novo_sign_question)
 - [绝佳攻略题](novo_doc_question)
+- [游戏题](novo_game_question)
 - [提交答题](novo_question_answer)
 - [判断答题状态](novo_question_answer_status)
 
