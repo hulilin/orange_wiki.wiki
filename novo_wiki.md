@@ -55,3 +55,5 @@
 ## 数据统计
 - [答题统计](novo_quesiton_data)
 - [访问统计](novo_access_data)
+- [游戏参与统计](novo_game_data)
+- [游戏答题统计](novo_game_question)
