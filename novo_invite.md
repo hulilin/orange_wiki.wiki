@@ -1,5 +1,5 @@
 
-# 获取问题列表
+# 邀请新用户
     https://weixueservice-welearning.synapse-ai.cn/novo/invite
 
 ### 参数（GET)
